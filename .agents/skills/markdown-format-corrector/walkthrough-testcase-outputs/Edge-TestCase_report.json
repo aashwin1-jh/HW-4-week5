@@ -1,0 +1,33 @@
+{
+  "issues_found": [
+    {
+      "type": "heading_skip",
+      "line": 3,
+      "original": 3,
+      "corrected": 2,
+      "message": "Heading skips from 1 to 3 \u2014 corrected to 2"
+    },
+    {
+      "type": "heading_skip",
+      "line": 5,
+      "original": 6,
+      "corrected": 3,
+      "message": "Heading skips from 2 to 6 \u2014 corrected to 3"
+    },
+    {
+      "type": "heading_skip",
+      "line": 30,
+      "original": 6,
+      "corrected": 4,
+      "message": "Heading skips from 3 to 6 \u2014 corrected to 4"
+    }
+  ],
+  "fixes_applied": [
+    "Corrected heading ### \u2192 ## (line 3)",
+    "Corrected heading ###### \u2192 ### (line 5)",
+    "Corrected heading ###### \u2192 #### (line 30)",
+    "Removed multiple consecutive blank lines"
+  ],
+  "total_issues": 3,
+  "total_fixes": 4
+}

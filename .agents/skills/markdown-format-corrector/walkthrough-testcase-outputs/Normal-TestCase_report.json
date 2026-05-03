@@ -1,0 +1,36 @@
+{
+  "issues_found": [
+    {
+      "type": "heading_skip",
+      "line": 2,
+      "original": 4,
+      "corrected": 2,
+      "message": "Heading skips from 1 to 4 \u2014 corrected to 2"
+    },
+    {
+      "type": "mixed_list_markers",
+      "message": "Mixed list markers found: 4 dashes, 9 stars, 0 plus"
+    }
+  ],
+  "fixes_applied": [
+    "Corrected heading #### \u2192 ## (line 2)",
+    "Removed multiple consecutive blank lines",
+    "Added blank line before heading (line 2)",
+    "Fixed spacing after heading markers",
+    "Normalized list marker to '*'",
+    "Normalized list marker to '*'",
+    "Normalized list marker to '*'",
+    "Normalized list marker to '*'",
+    "Normalized list marker to '*'",
+    "Normalized list marker to '*'",
+    "Normalized list marker to '*'",
+    "Normalized list marker to '*'",
+    "Normalized list marker to '*'",
+    "Normalized list marker to '*'",
+    "Normalized list marker to '*'",
+    "Normalized list marker to '*'",
+    "Normalized list marker to '*'"
+  ],
+  "total_issues": 2,
+  "total_fixes": 17
+}
